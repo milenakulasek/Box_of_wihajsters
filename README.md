@@ -1,4 +1,4 @@
-# A collection of efficient 'wihajsters' to handle the tedious, everyday tasks of bioinformatics.
+# A collection of tiny bioinfo tools
 
 ## What's inside?
 
