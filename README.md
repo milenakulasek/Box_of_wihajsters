@@ -1,13 +1,14 @@
-# A collection of tiny bioinfo tools
+# A collection of efficient 'wihajsters' to handle the tedious, everyday tasks of bioinformatics.
 
 ## What's inside?
 
-| File names     | Description                                                                    |
-|---------|--------------------------------------------------------------------------------|
-| aa_fetching.py | A python script for **fetching aminoacid sequences** from the NCBI Entrez database |
-| nt_fetching.py | A python script for **fetching mRNA sequences** from the NCBI Entrez database      |
+| File names     | Description                                                                    | Dependencies |
+|---------|--------------------------------------------------------------------------------|-----------|
+| aa_fetching.py | A python script for **fetching aminoacid sequences** from the NCBI Entrez database | python3, biopython (Bio module) |
+| nt_fetching.py | A python script for **fetching mRNA sequences** from the NCBI Entrez database      | python3, biopython (Bio module) |
+| genome_fetcher.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk
 
-## How to begin
+## How to run .py scripts:
 
 Please, ensure you have installed `Python 3` and `biopython`. Download the script and run it:
 
