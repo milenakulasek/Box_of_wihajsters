@@ -1,4 +1,4 @@
-# A collection of efficient 'wihajsters' to handle the tedious, everyday tasks of bioinformatics.
+# A collection of tiny bioinfo tools
 
 ## What's inside?
 
@@ -35,5 +35,3 @@ python script-name.py
 - Paste it into a cell in your Jupyter Notebook.
 - Run: Press Shift + Enter to execute the code.
 
----
-PS. **Wihajster** (pronounced _vee-HIGH-ster_) is a "placeholder name" used when you cannot remember or do not know the technical name for a specific object. Synonyms: dyngs, ustrojstwo, tenteges.
