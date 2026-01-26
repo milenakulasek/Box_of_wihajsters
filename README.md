@@ -6,7 +6,7 @@
 |---------|--------------------------------------------------------------------------------|-----------|
 | aa_fetching.py | A python script for **fetching aminoacid sequences** from the NCBI Entrez database | python3, biopython (Bio module) |
 | nt_fetching.py | A python script for **fetching mRNA sequences** from the NCBI Entrez database      | python3, biopython (Bio module) |
-| genome_miner.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk
+| genome_miner.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk |
 
 ## How to run .py scripts:
 
@@ -34,4 +34,33 @@ python script-name.py
 - Copy the entire code.
 - Paste it into a cell in your Jupyter Notebook.
 - Run: Press Shift + Enter to execute the code.
+
+## How to run genome_miner.sh?
+
+Genome miner is a tool for searching genese in genomes based on homology. After successfully running it, you'll get **nucleotide** sequences of: promoter regions (-1 -> -1000 nt before the alignment, i.e. containing promoter + 5'UTR + probably part of coding sequence), gene bodies without UTRs, cds, and **aminoacid** sequences of putative proteins.
+
+**Before you start:**
+
+Prepare a working directory containing:
+- genome sequence in FASTA format
+- the `genome_miner.sh` script
+Also, prepare the UniProt ID of your target protein to identify its homologues in the genome (you can find it the 'Entry' column).
+
+![UniProt searching](UniProt_ID.png "Example of a UniProt search result. Use the identifiers found in the 'Entry' column as input for the script.")
+
+Change `genome_miner.sh` mode to executable:
+
+```bash
+chmod +x genome_miner.sh
+```
+Install the dependencies:
+
+```bash
+conda install exonerate samtools gffread seqtk
+```
+
+**Run the script:**
+```bash
+./genome_miner.sh <UniProt ID> <genome.fasta>
+```
 
