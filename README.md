@@ -44,6 +44,7 @@ Genome miner is a tool for searching genese in genomes based on homology. After 
 Prepare a working directory containing:
 - genome sequence in FASTA format
 - the `genome_miner.sh` script
+
 Also, prepare the UniProt ID of your target protein to identify its homologues in the genome (you can find it the 'Entry' column).
 
 ![UniProt searching](UniProt_IDs.png "Example of a UniProt search result. Use the identifiers found in the 'Entry' column as input for the script.")
