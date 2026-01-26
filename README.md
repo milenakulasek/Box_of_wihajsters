@@ -46,7 +46,7 @@ Prepare a working directory containing:
 - the `genome_miner.sh` script
 Also, prepare the UniProt ID of your target protein to identify its homologues in the genome (you can find it the 'Entry' column).
 
-![UniProt searching](UniProt_ID.png "Example of a UniProt search result. Use the identifiers found in the 'Entry' column as input for the script.")
+![UniProt searching](UniProt_IDs.png "Example of a UniProt search result. Use the identifiers found in the 'Entry' column as input for the script.")
 
 Change `genome_miner.sh` mode to executable:
 
