@@ -6,7 +6,7 @@
 |---------|--------------------------------------------------------------------------------|-----------|
 | aa_fetching.py | A python script for **fetching aminoacid sequences** from the NCBI Entrez database | python3, biopython (Bio module) |
 | nt_fetching.py | A python script for **fetching mRNA sequences** from the NCBI Entrez database      | python3, biopython (Bio module) |
-| genome_fetcher.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk
+| genome_miner.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk
 
 ## How to run .py scripts:
 
