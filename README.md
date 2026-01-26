@@ -1,4 +1,4 @@
-# A collection of tiny bioinfo tools
+# A box of tiny bioinfo tools
 
 ## What's inside?
 
@@ -37,7 +37,12 @@ python script-name.py
 
 ## How to run genome_miner.sh?
 
-Genome miner is a tool for searching genese in genomes based on homology. After successfully running it, you'll get **nucleotide** sequences of: promoter regions (-1 -> -1000 nt before the alignment, i.e. containing promoter + 5'UTR + probably part of coding sequence), gene bodies without UTRs, cds, and **aminoacid** sequences of putative proteins.
+Genome miner is a tool for searching genese in genomes based on homology. After successfully running it, you'll get:
+- **nucleotide** sequences of:
+    - promoter regions (-1 -> -1000 nt upstream the alignment, i.e. containing promoter + 5'UTR + probably part of coding sequence),
+    - gene bodies without UTRs
+    - cds, 
+- **aminoacid** sequences of putative proteins.
 
 **Before you start:**
 
@@ -45,7 +50,7 @@ Prepare a working directory containing:
 - genome sequence in FASTA format
 - the `genome_miner.sh` script
 
-Also, prepare the UniProt ID of your target protein to identify its homologues in the genome (you can find it the 'Entry' column).
+Also, prepare the UniProt ID of your query protein to identify its homologues in the genome (you can find it the 'Entry' column).
 
 ![UniProt searching](UniProt_IDs.png "Example of a UniProt search result. Use the identifiers found in the 'Entry' column as input for the script.")
 
