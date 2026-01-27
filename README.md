@@ -72,12 +72,15 @@ conda install exonerate samtools gffread seqtk
 ```
 `<query_protein>` _required_
 - either **UniPrit ID** or name of the local **FASTA file**;
+
 `<genome.fasta>` _required_
 - name of the local **FASTA file** with the genome sequence;
+
 `[promoter_length]` _optional_
 - must be an **integer**
 - default = 1000
 - the length of the fetched "promoter" (region upstream the aligned query protein)
+
 `[score_factor]` _optional_
 - must be an **integer**
 - default = 2
