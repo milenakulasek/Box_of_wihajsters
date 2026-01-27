@@ -2,11 +2,11 @@
 
 ## What's inside?
 
-| File names     | Description                                                                    | Dependencies |
-|---------|--------------------------------------------------------------------------------|-----------|
-| aa_fetching.py | A python script for **fetching aminoacid sequences** from the NCBI Entrez database | python3, biopython (Bio module) |
-| nt_fetching.py | A python script for **fetching mRNA sequences** from the NCBI Entrez database      | python3, biopython (Bio module) |
-| genome_miner.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk |
+| File names     | Description                                                                    | Dependencies | OS |
+|---------|--------------------------------------------------------------------------------|-----------|---------|
+| aa_fetching.py | A python script for **fetching aminoacid sequences** from the NCBI Entrez database | python3, biopython (Bio module) | Linux, Windows |
+| nt_fetching.py | A python script for **fetching mRNA sequences** from the NCBI Entrez database      | python3, biopython (Bio module) | Linux, Windows |
+| genome_miner.sh | A Bash script for homology-based **gene hunting** in a genome | exonerate, samtools, gffread, seqtk | Linux |
 
 ## How to run .py scripts:
 
@@ -49,9 +49,10 @@ Genome miner is a tool for searching genese in genomes based on homology. After 
 Prepare a working directory containing:
 - genome sequence in FASTA format
 - the `genome_miner.sh` script
-
-Also, prepare the UniProt ID of your query protein to identify its homologues in the genome (you can find it the 'Entry' column).
-
+- information about the query protein:
+    - local FASTA file: A file ending in .fasta containing the amino acid sequence you wish to search with.
+    - OR UniProt ID: The unique Accession Number (e.g., Q9UW13) of your query protein. The script will automatically fetch the sequence from UniProt. Note: You can find this in the 'Entry' column of UniProt search results:
+    
 ![UniProt searching](UniProt_IDs.png "Example of a UniProt search result. Use the identifiers found in the 'Entry' column as input for the script.")
 
 Change `genome_miner.sh` mode to executable:
@@ -67,6 +68,21 @@ conda install exonerate samtools gffread seqtk
 
 **Run the script:**
 ```bash
-./genome_miner.sh <UniProt ID> <genome.fasta>
+./genome_miner.sh <query_protein> <genome.fasta> [promoter_length] [score_factor]
 ```
+`<query_protein>` _required_
+- either **UniPrit ID** or name of the local **FASTA file**;
+`<genome.fasta>` _required_
+- name of the local **FASTA file** with the genome sequence;
+`[promoter_length]` _optional_
+- must be an **integer**
+- default = 1000
+- the length of the fetched "promoter" (region upstream the aligned query protein)
+`[score_factor]` _optional_
+- must be an **integer**
+- default = 2
+- the factor by which the cutoff score value will be filtered
+- cutoff score = **score factor** * query length
+- the higher, the stricter the algoritm and thus less results
+
 
